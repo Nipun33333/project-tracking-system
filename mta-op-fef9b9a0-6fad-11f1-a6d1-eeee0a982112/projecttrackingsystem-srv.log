@@ -1,0 +1,166 @@
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:21:10.722925] Updated app with guid 8b6b1ce4-e930-4330-9513-3f0544fcaa45 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:21:10.805825] Updating process: "web" (STDOUT, API)#
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:21:40.797044] Uploading app package for app with guid 8b6b1ce4-e930-4330-9513-3f0544fcaa45 (STDOUT, API)#
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:21:40.998178] Updated app with guid 8b6b1ce4-e930-4330-9513-3f0544fcaa45 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:00.563375] Creating build for app with guid 8b6b1ce4-e930-4330-9513-3f0544fcaa45 (STDOUT, API)#
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:01.046205] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:01.147368] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:01.147469] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 795663fb-2967-40e4-a682-e8766acee8b9 (STDOUT, STG)#
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:02.101616] Security group rules were updated (STDOUT, STG)#
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:02.188295] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 795663fb-2967-40e4-a682-e8766acee8b9 (STDOUT, STG)#
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:02.832952] Downloading app package... (STDOUT, STG)#
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:02.832960] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:02.967678] Downloaded build artifacts cache (224B) (STDOUT, STG)#
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:06.177965] Downloaded app package (25.9M) (STDOUT, STG)#
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:06.311117] -----> Nodejs Buildpack version 1.9.1 (STDOUT, STG)#
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:07.261917] -----> Bootstrapping python (STDOUT, STG)#
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:07.261930] -----> Installing python 3.13.13 (STDOUT, STG)#
+#2026 06 24 09:22:10.511#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16145#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:07.262038] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/268a5e3743d51a14b86ea9da64439307/python_3.13.13_linux_x64_cflinuxfs4_8311abbf.tgz] (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:11.829558] -----> Installing binaries (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:11.830005] engines.node (package.json): >=20 (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:11.830028] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:11.830083] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:11.830213] -----> Installing node 24.15.0 (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:11.830457] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/6441e97e6386f47ec4c16cfdf8db0a17/node_24.15.0_linux_x64_cflinuxfs4_1a62d98b.tgz] (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:14.234546] Using default npm version: 11.12.1 (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:14.234574] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:14.234714] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/e4fe26756e9984a665478d350474fa2e/yarn_1.22.22_linux_noarch_any-stack_b6132b86.tgz] (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:14.619539] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:14.619545] -----> Creating runtime environment (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:14.621383] NODE_ENV=production (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:14.621410] NODE_HOME=/tmp/contents21789614/deps/0/node (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:14.621414] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:14.621416] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:14.621419] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:14.621422] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:14.621505] -----> Building dependencies (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:14.621529] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:14.621589] Rebuilding any native modules (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:15.751448] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:15.753578] npm notice (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:15.753595] npm notice New minor version of npm available! 11.12.1 -> 11.17.0 (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:15.753598] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0 (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:15.753605] npm notice To update run: npm install -g npm@11.17.0 (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:15.753608] npm notice (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:15.817118] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:16.641461] up to date in 743ms (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:16.641704] 39 packages are looking for funding (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:16.641726] run `npm fund` for details (STDOUT, STG)#
+#2026 06 24 09:22:20.477#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10485#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:17.942786] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 06 24 09:22:40.868#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10499#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:32.613671] Exit status 0 (STDOUT, STG)#
+#2026 06 24 09:22:40.868#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10499#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:32.613742] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 06 24 09:22:40.868#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10499#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:32.613793] Uploading droplet... (STDOUT, STG)#
+#2026 06 24 09:22:40.868#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10499#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:32.613817] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 06 24 09:22:40.868#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10499#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:32.639261] Uploaded build artifacts cache (222B) (STDOUT, STG)#
+#2026 06 24 09:22:40.868#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10499#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:33.548066] Creating droplet for app with guid 8b6b1ce4-e930-4330-9513-3f0544fcaa45 (STDOUT, API)#
+#2026 06 24 09:22:40.868#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10499#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:36.628768] Uploaded droplet (79.8M) (STDOUT, STG)#
+#2026 06 24 09:22:40.868#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10499#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:36.661748] Uploading complete (STDOUT, STG)#
+#2026 06 24 09:22:40.868#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10499#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:37.242429] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 795663fb-2967-40e4-a682-e8766acee8b9 (STDOUT, STG)#
+#2026 06 24 09:22:40.868#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10499#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:37.242473] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 795663fb-2967-40e4-a682-e8766acee8b9 (STDOUT, STG)#
+#2026 06 24 09:22:40.868#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10499#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:37.293942] Staging complete for build 795663fb-2967-40e4-a682-e8766acee8b9 (STDOUT, API)#
+#2026 06 24 09:22:40.868#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-10499#
+[PollStageAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:40.345539] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 795663fb-2967-40e4-a682-e8766acee8b9 (STDOUT, STG)#
+#2026 06 24 09:22:51.195#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16169#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:40.965557] Updated app with guid 8b6b1ce4-e930-4330-9513-3f0544fcaa45 ({:droplet_guid=>"99582cb3-c7cd-445e-b847-21ee06586bed"}) (STDOUT, API)#
+#2026 06 24 09:22:51.195#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16169#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:41.173295] Creating revision for app with guid 8b6b1ce4-e930-4330-9513-3f0544fcaa45 (STDOUT, API)#
+#2026 06 24 09:22:51.195#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16169#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:41.215068] Starting app with guid 8b6b1ce4-e930-4330-9513-3f0544fcaa45 (STDOUT, API)#
+#2026 06 24 09:22:51.195#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16169#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:41.637698] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 creating container for instance 88f24967-9528-4e7a-6cc3-56d9 (STDOUT, CELL)#
+#2026 06 24 09:22:51.195#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16169#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:42.564574] Security group rules were updated (STDOUT, CELL)#
+#2026 06 24 09:22:51.195#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16169#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:42.670402] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully created container for instance 88f24967-9528-4e7a-6cc3-56d9 (STDOUT, CELL)#
+#2026 06 24 09:22:51.195#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16169#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:42.995767] Downloading droplet... (STDOUT, CELL)#
+#2026 06 24 09:22:51.195#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16169#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:50.811647] Downloaded droplet (79.8M) (STDOUT, CELL)#
+#2026 06 24 09:22:51.195#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16169#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:50.811788] Starting health monitoring of container (STDOUT, CELL)#
+#2026 06 24 09:22:51.195#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16169#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:50.979206] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 06 24 09:23:02.571#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16178#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:51.204918] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 06 24 09:23:02.571#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16178#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:51.703697] > projecttrackingsystem@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 06 24 09:23:02.571#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16178#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:51.703728] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 06 24 09:23:02.571#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16178#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:52.036696] {"level":"info","logger":"cds","timestamp":"2026-06-24T09:22:52.035Z","layer":"cds","component_type":"application","container_id":"10.32.1.5","component_id":"8b6b1ce4-e930-4330-9513-3f0544fcaa45","component_name":"projecttrackingsystem-srv","component_instance":0,"source_instance":0,"organization_name":"7620f4aftrial","organization_id":"674c4d01-c905-4aa3-b2d1-10e0083b7a35","space_name":"dev","space_id":"b012643d-6c96-4dc9-ab4b-aebd3c438acb","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 24 09:23:02.571#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16178#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:52.037131] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 06 24 09:23:02.571#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16178#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:52.269130] {"level":"info","logger":"cds","timestamp":"2026-06-24T09:22:52.268Z","layer":"cds","component_type":"application","container_id":"10.32.1.5","component_id":"8b6b1ce4-e930-4330-9513-3f0544fcaa45","component_name":"projecttrackingsystem-srv","component_instance":0,"source_instance":0,"organization_name":"7620f4aftrial","organization_id":"674c4d01-c905-4aa3-b2d1-10e0083b7a35","space_name":"dev","space_id":"b012643d-6c96-4dc9-ab4b-aebd3c438acb","msg":"connect to db > hana {\n  database_id: '98647733-a0f5-498e-8175-ae2266b5c57c',\n  host: '98647733-a0f5-498e-8175-ae2266b5c57c.hna1.prod-us10.hanacloud.ondemand.com',\n  port: '443',\n  driver: 'com.sap.db.jdbc.Driver',\n  url: 'jdbc:sap://98647733-a0f5-498e-8175-ae2266b5c57c.hna1.prod-us10.hanacloud.ondemand.com:443?encrypt=true&validateCertificate=true&currentschema=18974C4F7A324A8280D9C05D4436068A',\n  schema: '18974C4F7A324A8280D9C05D4436068A',\n  certificate: '...',\n  hdi_user: '18974C4F7A324A8280D9C05D4436068A_2TAVRW5RFEBHX9WOP7FA9OXZR_DT',\n  hdi_password: '...',\n  user: '18974C4F7A324A8280D9C05D4436068A_2TAVRW5RFEBHX9WOP7FA9OXZR_RT',\n  password: '...'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 24 09:23:02.571#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16178#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:52.296387] {"level":"info","logger":"cds","timestamp":"2026-06-24T09:22:52.295Z","layer":"cds","component_type":"application","container_id":"10.32.1.5","component_id":"8b6b1ce4-e930-4330-9513-3f0544fcaa45","component_name":"projecttrackingsystem-srv","component_instance":0,"source_instance":0,"organization_name":"7620f4aftrial","organization_id":"674c4d01-c905-4aa3-b2d1-10e0083b7a35","space_name":"dev","space_id":"b012643d-6c96-4dc9-ab4b-aebd3c438acb","msg":"using auth strategy { kind: 'jwt' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 24 09:23:02.571#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16178#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:52.343104] {"level":"info","logger":"cds","timestamp":"2026-06-24T09:22:52.342Z","layer":"cds","component_type":"application","container_id":"10.32.1.5","component_id":"8b6b1ce4-e930-4330-9513-3f0544fcaa45","component_name":"projecttrackingsystem-srv","component_instance":0,"source_instance":0,"organization_name":"7620f4aftrial","organization_id":"674c4d01-c905-4aa3-b2d1-10e0083b7a35","space_name":"dev","space_id":"b012643d-6c96-4dc9-ab4b-aebd3c438acb","msg":"serving ProjectService {\n  at: [ '/odata/v4/project' ],\n  decl: 'srv/csn.json:921',\n  impl: 'srv/project-service.js'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 24 09:23:02.571#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16178#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:52.349905] {"level":"info","logger":"cds","timestamp":"2026-06-24T09:22:52.349Z","layer":"cds","component_type":"application","container_id":"10.32.1.5","component_id":"8b6b1ce4-e930-4330-9513-3f0544fcaa45","component_name":"projecttrackingsystem-srv","component_instance":0,"source_instance":0,"organization_name":"7620f4aftrial","organization_id":"674c4d01-c905-4aa3-b2d1-10e0083b7a35","space_name":"dev","space_id":"b012643d-6c96-4dc9-ab4b-aebd3c438acb","msg":"server listening on { url: 'http://localhost:8080' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 24 09:23:02.571#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16178#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:52.351240] {"level":"info","logger":"cds","timestamp":"2026-06-24T09:22:52.351Z","layer":"cds","component_type":"application","container_id":"10.32.1.5","component_id":"8b6b1ce4-e930-4330-9513-3f0544fcaa45","component_name":"projecttrackingsystem-srv","component_instance":0,"source_instance":0,"organization_name":"7620f4aftrial","organization_id":"674c4d01-c905-4aa3-b2d1-10e0083b7a35","space_name":"dev","space_id":"b012643d-6c96-4dc9-ab4b-aebd3c438acb","msg":"server v9.9.1 launched in 635 ms","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 24 09:23:02.571#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16178#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:54.664143] Container became healthy (STDOUT, CELL)#
+#2026 06 24 09:23:02.571#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-srv#flowable-async-job-executor-thread-16178#
+[PollStartAppStatusExecution] 8b6b1ce4-e930-4330-9513-3f0544fcaa45 [2026-06-24T09:22:54.688628] Process became ready with guid 8b6b1ce4-e930-4330-9513-3f0544fcaa45 payload: {"instance"=>"88f24967-9528-4e7a-6cc3-56d9", "index"=>0, "cell_id"=>"d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0", "ready"=>true, "version"=>"33437565-530e-44a7-87e7-126ddc3869fd"} (STDOUT, API)#

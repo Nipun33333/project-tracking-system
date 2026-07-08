@@ -1,0 +1,4 @@
+ID,projectName,totalBudget,totalActualCost,totalForecastCost,totalRevenue,totalProfit,totalProjects,riskProjects
+11111111-aaaa-bbbb-cccc-111111111111,Project A,100000,50000,70000,150000,100000,1,0
+22222222-bbbb-cccc-dddd-222222222222,Project B,200000,100000,180000,300000,200000,1,1
+33333333-cccc-dddd-eeee-333333333333,ALL,300000,150000,250000,450000,300000,2,1

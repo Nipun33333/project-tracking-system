@@ -1,0 +1,298 @@
+<mvc:View
+controllerName="projecttracking.projecttracking.ext.dashboard.Dashboard"
+xmlns:mvc="sap.ui.core.mvc"
+xmlns="sap.m"
+xmlns:core="sap.ui.core"
+xmlns:viz="sap.viz.ui5.controls"
+xmlns:viz.data="sap.viz.ui5.data"
+xmlns:viz.feeds="sap.viz.ui5.controls.common.feeds">
+
+
+<Page
+    id="dashboardPage"
+    title="Executive Dashboard">
+
+    <content>
+
+        <VBox class="sapUiMediumMargin">
+
+           <VBox class="sapUiMediumMarginBottom">
+
+
+<Title
+    text="🚀 Project Tracking System"
+    level="H1" />
+
+<Text
+    text="Executive AI-Powered Project Management Dashboard" />
+
+
+</VBox>
+
+
+                <HBox
+ class="sapUiSmallMarginBottom"
+ justifyContent="SpaceBetween">
+
+
+<ObjectStatus
+    text="🟢 Live Dashboard (Auto Refresh: 30 sec)"
+    state="Success" />
+
+<Text
+    text="{dashboard>/lastRefresh}" />
+
+
+</HBox>
+
+
+            <Toolbar class="sapUiSmallMarginTop">
+
+                <Title text="Select Project" />
+
+                <Select
+                    id="projectFilter"
+                    width="250px"
+                    change=".onProjectChange">
+
+                    <items>
+
+                        <core:Item
+                            key="ALL"
+                            text="All Projects" />
+
+                        <core:Item
+                            key="Project A"
+                            text="Project A" />
+
+                        <core:Item
+                            key="Project B"
+                            text="Project B" />
+
+                    </items>
+
+                </Select>
+
+            </Toolbar>
+
+            <SearchField
+    id="projectSearch"
+    width="300px"
+    placeholder="Search Project A / Project B"
+    liveChange=".onProjectSearch"
+    class="sapUiSmallMarginTop" />
+
+            <Button
+    id="themeBtn"
+    text="🌙 Toggle Theme"
+    type="Transparent"
+    press=".onToggleTheme"
+    class="sapUiSmallMarginTop" />
+
+            <HBox>
+
+                <Button
+                    text="Export Dashboard Data"
+                    type="Emphasized"
+                    press=".onExportExcel" />
+
+                <Button
+                    text="Download PDF Report"
+                    type="Accept"
+                    press=".onDownloadPDF"
+                    class="sapUiTinyMarginBegin" />
+
+                    <Button
+    text="🔄 Refresh Dashboard"
+    type="Ghost"
+    press=".onRefreshDashboard"
+    class="sapUiTinyMarginBegin" />
+
+    <Button
+    id="btnProjects"
+    text="📂 Open Project Tracking"
+    type="Emphasized"
+    press=".onOpenProjects"/>
+
+    
+
+   
+
+
+    <HBox class="sapUiSmallMarginBottom">
+
+    <ObjectStatus
+        text="🔔 Alerts (1)"
+        state="Warning" />
+
+    <ObjectStatus
+        text="🔴 High Risk : 1"
+        state="Error"
+        class="sapUiTinyMarginBegin" />
+
+</HBox>
+
+            </HBox>
+
+            <HBox
+                justifyContent="SpaceAround"
+                wrap="Wrap">
+
+                <GenericTile header="Total Budget">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/totalBudget}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Actual Cost">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/totalActualCost}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Revenue">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/totalRevenue}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Profit">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/totalProfit}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Total Projects">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/totalProjects}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Risk Projects">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/riskProjects}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Forecast Cost">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/forecastCost}" />
+                    </TileContent>
+                </GenericTile>
+
+            </HBox>
+
+            <Toolbar class="sapUiMediumMarginTop">
+                <Title text="Executive Summary" />
+            </Toolbar>
+
+            <HBox
+                justifyContent="SpaceAround"
+                wrap="Wrap">
+
+                <GenericTile header="Average Margin">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/executive/avgMargin}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Revenue">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/executive/totalRevenue}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Profit">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/executive/totalProfit}" />
+                    </TileContent>
+                </GenericTile>
+
+            </HBox>
+
+
+<Toolbar class="sapUiMediumMarginTop">
+    <Title text="Analytics Dashboard"/>
+</Toolbar>
+
+<HBox
+    wrap="Wrap"
+    justifyContent="SpaceAround">
+
+   <GenericTile
+    header="📊 Revenue vs Cost"
+    subheader="Click to View"
+    press=".onRevenueChart">
+
+    <TileContent>
+        <ImageContent src="sap-icon://pie-chart"/>
+    </TileContent>
+
+</GenericTile>
+    <GenericTile
+    header="📈 Budget Forecast"
+    subheader="Click to View"
+    press=".onForecast">
+
+    <TileContent>
+        <ImageContent src="sap-icon://line-chart"/>
+    </TileContent>
+
+</GenericTile>
+
+    <GenericTile
+    header="🤖 AI Insights"
+    subheader="Click to View"
+    press=".onAI">
+
+    <TileContent>
+        <ImageContent src="sap-icon://lightbulb"/>
+    </TileContent>
+
+</GenericTile>
+
+    <GenericTile
+    header="⚠ Risk Alerts"
+    subheader="Click to View"
+    press=".onRisk">
+
+    <TileContent>
+        <ImageContent src="sap-icon://alert"/>
+    </TileContent>
+
+</GenericTile>
+
+    <GenericTile
+    header="📉 Scenario Simulation"
+    subheader="Click to View"
+    press=".onScenario">
+
+    <TileContent>
+        <ImageContent src="sap-icon://simulate"/>
+    </TileContent>
+
+</GenericTile>
+    <GenericTile
+    header="👨‍💻 Top Resources"
+    subheader="Click to View"
+    press=".onResources">
+
+    <TileContent>
+        <ImageContent src="sap-icon://employee"/>
+    </TileContent>
+
+</GenericTile>
+
+</HBox>
+
+
+            
+
+        </VBox>
+
+    </content>
+
+</Page>
+
+
+</mvc:View>

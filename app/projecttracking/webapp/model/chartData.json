@@ -1,0 +1,61 @@
+{
+"costRevenue": [
+{
+"Type": "Revenue",
+"Amount": 5000
+},
+{
+"Type": " Actual Cost",
+"Amount": 1500
+},
+{
+    "Type": "Profit",
+    "Amount": 3000
+  }
+],
+
+"resourceUtilization": [
+{
+"Resource": "Rahul",
+"Utilization": 85
+},
+{
+"Resource": "Priya",
+"Utilization": 70
+},
+{
+"Resource": "Amit",
+"Utilization": 95
+}
+],
+
+"riskSeverity": [
+{
+"Severity": "High",
+"Count": 2
+},
+{
+"Severity": "Medium",
+"Count": 3
+},
+{
+"Severity": "Low",
+"Count": 5
+}
+],
+
+"budgetForecast": [
+  {
+    "Type": "Budget",
+    "Amount": 3000
+  },
+  {
+    "Type": "Forecast",
+    "Amount": 2500
+  },
+  {
+    "Type": "Actual Cost",
+    "Amount": 1500
+  }
+]
+}

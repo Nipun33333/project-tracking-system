@@ -1,0 +1,247 @@
+Retrieving logs for app projecttrackingsystem-db-deployer in org 7620f4aftrial / space dev as cu240220820@coeruniversity.ac.in...
+
+   2026-06-24T14:51:10.93+0530 [API/2] OUT Updated app with guid 5c727d0a-7144-4211-9fde-81989a0365b9 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}})
+   2026-06-24T14:51:11.04+0530 [API/11] OUT Updating process: "web"
+   2026-06-24T14:51:20.16+0530 [API/2] OUT Uploading app package for app with guid 5c727d0a-7144-4211-9fde-81989a0365b9
+   2026-06-24T14:51:20.35+0530 [API/10] OUT Updated app with guid 5c727d0a-7144-4211-9fde-81989a0365b9 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"})
+   2026-06-24T14:51:30.33+0530 [API/2] OUT Creating build for app with guid 5c727d0a-7144-4211-9fde-81989a0365b9
+   2026-06-24T14:51:30.81+0530 [STG/0] OUT Downloading nodejs_buildpack...
+   2026-06-24T14:51:30.85+0530 [STG/0] OUT Downloaded nodejs_buildpack
+   2026-06-24T14:51:30.85+0530 [STG/0] OUT Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 2ea21c10-310c-4bba-9492-5e094ffd3931
+   2026-06-24T14:51:31.69+0530 [STG/0] OUT Security group rules were updated
+   2026-06-24T14:51:31.78+0530 [STG/0] OUT Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 2ea21c10-310c-4bba-9492-5e094ffd3931
+   2026-06-24T14:51:32.26+0530 [STG/0] OUT Downloading app package...
+   2026-06-24T14:51:32.26+0530 [STG/0] OUT Downloading build artifacts cache...
+   2026-06-24T14:51:32.39+0530 [STG/0] OUT Downloaded build artifacts cache (224B)
+   2026-06-24T14:51:32.65+0530 [STG/0] OUT Downloaded app package (2.3M)
+   2026-06-24T14:51:32.77+0530 [STG/0] OUT -----> Nodejs Buildpack version 1.9.1
+   2026-06-24T14:51:32.92+0530 [STG/0] OUT -----> Bootstrapping python
+   2026-06-24T14:51:32.92+0530 [STG/0] OUT -----> Installing python 3.13.13
+   2026-06-24T14:51:32.92+0530 [STG/0] OUT Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/268a5e3743d51a14b86ea9da64439307/python_3.13.13_linux_x64_cflinuxfs4_8311abbf.tgz]
+   2026-06-24T14:51:37.82+0530 [STG/0] OUT -----> Installing binaries
+   2026-06-24T14:51:37.82+0530 [STG/0] OUT engines.node (package.json): >=18
+   2026-06-24T14:51:37.82+0530 [STG/0] OUT engines.npm (package.json): unspecified (use default)
+   2026-06-24T14:51:37.82+0530 [STG/0] OUT [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html
+   2026-06-24T14:51:37.82+0530 [STG/0] OUT -----> Installing node 24.15.0
+   2026-06-24T14:51:37.82+0530 [STG/0] OUT Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/6441e97e6386f47ec4c16cfdf8db0a17/node_24.15.0_linux_x64_cflinuxfs4_1a62d98b.tgz]
+   2026-06-24T14:51:40.52+0530 [STG/0] OUT Using default npm version: 11.12.1
+   2026-06-24T14:51:40.52+0530 [STG/0] OUT -----> Installing yarn 1.22.22
+   2026-06-24T14:51:40.52+0530 [STG/0] OUT Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/e4fe26756e9984a665478d350474fa2e/yarn_1.22.22_linux_noarch_any-stack_b6132b86.tgz]
+   2026-06-24T14:51:40.93+0530 [STG/0] OUT Installed yarn 1.22.22
+   2026-06-24T14:51:40.93+0530 [STG/0] OUT -----> Creating runtime environment
+   2026-06-24T14:51:40.93+0530 [STG/0] OUT NODE_ENV=production
+   2026-06-24T14:51:40.93+0530 [STG/0] OUT NODE_HOME=/tmp/contents4056326904/deps/0/node
+   2026-06-24T14:51:40.93+0530 [STG/0] OUT NODE_MODULES_CACHE=true
+   2026-06-24T14:51:40.93+0530 [STG/0] OUT NODE_VERBOSE=false
+   2026-06-24T14:51:40.93+0530 [STG/0] OUT NPM_CONFIG_LOGLEVEL=error
+   2026-06-24T14:51:40.93+0530 [STG/0] OUT NPM_CONFIG_PRODUCTION=true
+   2026-06-24T14:51:40.93+0530 [STG/0] OUT -----> Building dependencies
+   2026-06-24T14:51:40.93+0530 [STG/0] OUT Prebuild detected (node_modules already exists)
+   2026-06-24T14:51:40.93+0530 [STG/0] OUT Rebuilding any native modules
+   2026-06-24T14:51:41.48+0530 [STG/0] OUT rebuilt dependencies successfully
+   2026-06-24T14:51:41.55+0530 [STG/0] OUT Installing any new modules (package.json + package-lock.json)
+   2026-06-24T14:51:42.01+0530 [STG/0] OUT up to date in 383ms
+   2026-06-24T14:51:42.01+0530 [STG/0] OUT 4 packages are looking for funding
+   2026-06-24T14:51:42.01+0530 [STG/0] OUT run `npm fund` for details
+   2026-06-24T14:51:42.67+0530 [STG/0] OUT Contrast Security no credentials found. Will not write environment files.
+   2026-06-24T14:51:51.90+0530 [STG/0] OUT Exit status 0
+   2026-06-24T14:51:51.90+0530 [STG/0] OUT Uploading droplet, build artifacts cache...
+   2026-06-24T14:51:51.90+0530 [STG/0] OUT Uploading droplet...
+   2026-06-24T14:51:51.90+0530 [STG/0] OUT Uploading build artifacts cache...
+   2026-06-24T14:51:51.92+0530 [STG/0] OUT Uploaded build artifacts cache (224B)
+   2026-06-24T14:51:52.65+0530 [API/22] OUT Creating droplet for app with guid 5c727d0a-7144-4211-9fde-81989a0365b9
+   2026-06-24T14:51:55.72+0530 [STG/0] OUT Uploaded droplet (58.6M)
+   2026-06-24T14:51:55.74+0530 [STG/0] OUT Uploading complete
+   2026-06-24T14:51:56.25+0530 [STG/0] OUT Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 2ea21c10-310c-4bba-9492-5e094ffd3931
+   2026-06-24T14:51:56.25+0530 [STG/0] OUT Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 2ea21c10-310c-4bba-9492-5e094ffd3931
+   2026-06-24T14:51:56.30+0530 [API/2] OUT Staging complete for build 2ea21c10-310c-4bba-9492-5e094ffd3931
+   2026-06-24T14:51:58.86+0530 [STG/0] OUT Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 2ea21c10-310c-4bba-9492-5e094ffd3931
+   2026-06-24T14:52:00.39+0530 [API/18] OUT Updated app with guid 5c727d0a-7144-4211-9fde-81989a0365b9 ({:droplet_guid=>"5baca409-a80d-4718-a167-752d2fc66b0a"})
+   2026-06-24T14:52:01.06+0530 [CELL/0] OUT Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance df56f431-650e-47fe-af02-2fb4d3d1f76f
+   2026-06-24T14:52:01.93+0530 [CELL/0] OUT Security group rules were updated
+   2026-06-24T14:52:02.04+0530 [CELL/0] OUT Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance df56f431-650e-47fe-af02-2fb4d3d1f76f
+   2026-06-24T14:52:07.84+0530 [APP/TASK/deploy/0] OUT Invoking pre-start scripts.
+   2026-06-24T14:52:08.05+0530 [APP/TASK/deploy/0] OUT Invoking start command.
+   2026-06-24T14:52:08.54+0530 [APP/TASK/deploy/0] OUT > start
+   2026-06-24T14:52:08.54+0530 [APP/TASK/deploy/0] OUT > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT VCAP_SERVICES:
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT {
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT "hana": [
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT {
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT "name": "projecttrackingsystem-db",
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT "label": "hana",
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT "plan": "hdi-shared",
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT "credentials": {
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT "schema": "18974C4F7A324A8280D9C05D4436068A",
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT "database_id": "98647733-a0f5-498e-8175-ae2266b5c57c",
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT "user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_RT",
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT "hdi_user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_DT"
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT },
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT "tags": [
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT "hana",
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT "database",
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT "relational"
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT ]
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT }
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT ]
+   2026-06-24T14:52:08.71+0530 [APP/TASK/deploy/0] OUT }
+   2026-06-24T14:52:13.05+0530 [APP/TASK/deploy/0] OUT @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1
+   2026-06-24T14:52:13.05+0530 [APP/TASK/deploy/0] OUT Deployment started at 2026-06-24 09:22:13
+   2026-06-24T14:52:13.05+0530 [APP/TASK/deploy/0] OUT Using hdb@2.29.4 for connection
+   2026-06-24T14:52:13.05+0530 [APP/TASK/deploy/0] OUT Detection of server version failed; root cause: HANA Database instance is stopped
+   2026-06-24T14:52:13.05+0530 [APP/TASK/deploy/0] OUT Detection of cloud version failed; root cause: HANA Database instance is stopped
+   2026-06-24T14:52:13.05+0530 [APP/TASK/deploy/0] OUT Detection of container API version failed; root cause: HANA Database instance is stopped
+   2026-06-24T14:52:13.05+0530 [APP/TASK/deploy/0] OUT Detection of HDI version failed; root cause: HANA Database instance is stopped
+   2026-06-24T14:52:13.05+0530 [APP/TASK/deploy/0] OUT Deployment ended at 2026-06-24 09:22:13
+   2026-06-24T14:52:13.05+0530 [APP/TASK/deploy/0] ERR Error: Option parameter is not supported by the server; based on detected server version unknown
+   2026-06-24T14:52:13.05+0530 [APP/TASK/deploy/0] OUT (4s 469ms)
+   2026-06-24T14:52:13.07+0530 [APP/TASK/deploy/0] ERR npm notice
+   2026-06-24T14:52:13.07+0530 [APP/TASK/deploy/0] ERR npm notice New minor version of npm available! 11.12.1 -> 11.17.0
+   2026-06-24T14:52:13.07+0530 [APP/TASK/deploy/0] ERR npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0
+   2026-06-24T14:52:13.07+0530 [APP/TASK/deploy/0] ERR npm notice To update run: npm install -g npm@11.17.0
+   2026-06-24T14:52:13.07+0530 [APP/TASK/deploy/0] ERR npm notice
+   2026-06-24T14:52:13.14+0530 [APP/TASK/deploy/0] OUT Exit status 1
+   2026-06-24T14:52:13.63+0530 [CELL/0] OUT Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance df56f431-650e-47fe-af02-2fb4d3d1f76f
+   2026-06-24T14:52:13.63+0530 [CELL/0] OUT Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance df56f431-650e-47fe-af02-2fb4d3d1f76f
+   2026-06-24T14:52:16.57+0530 [CELL/0] OUT Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance df56f431-650e-47fe-af02-2fb4d3d1f76f
+   2026-06-24T14:52:22.43+0530 [CELL/0] OUT Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 140f2fb5-7312-4203-a030-5589013c7ea8
+   2026-06-24T14:52:23.37+0530 [CELL/0] OUT Security group rules were updated
+   2026-06-24T14:52:23.47+0530 [CELL/0] OUT Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 140f2fb5-7312-4203-a030-5589013c7ea8
+   2026-06-24T14:52:30.55+0530 [APP/TASK/deploy/0] OUT Invoking pre-start scripts.
+   2026-06-24T14:52:30.76+0530 [APP/TASK/deploy/0] OUT Invoking start command.
+   2026-06-24T14:52:31.38+0530 [APP/TASK/deploy/0] OUT > start
+   2026-06-24T14:52:31.38+0530 [APP/TASK/deploy/0] OUT > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT VCAP_SERVICES:
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT {
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT "hana": [
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT {
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT "name": "projecttrackingsystem-db",
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT "label": "hana",
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT "plan": "hdi-shared",
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT "credentials": {
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT "schema": "18974C4F7A324A8280D9C05D4436068A",
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT "database_id": "98647733-a0f5-498e-8175-ae2266b5c57c",
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT "user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_RT",
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT "hdi_user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_DT"
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT },
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT "tags": [
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT "hana",
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT "database",
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT "relational"
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT ]
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT }
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT ]
+   2026-06-24T14:52:31.54+0530 [APP/TASK/deploy/0] OUT }
+   2026-06-24T14:52:35.86+0530 [APP/TASK/deploy/0] OUT @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1
+   2026-06-24T14:52:35.86+0530 [APP/TASK/deploy/0] OUT Deployment started at 2026-06-24 09:22:35
+   2026-06-24T14:52:35.86+0530 [APP/TASK/deploy/0] OUT Using hdb@2.29.4 for connection
+   2026-06-24T14:52:35.86+0530 [APP/TASK/deploy/0] OUT Detection of server version failed; root cause: HANA Database instance is stopped
+   2026-06-24T14:52:35.86+0530 [APP/TASK/deploy/0] OUT Detection of cloud version failed; root cause: HANA Database instance is stopped
+   2026-06-24T14:52:35.86+0530 [APP/TASK/deploy/0] OUT Detection of container API version failed; root cause: HANA Database instance is stopped
+   2026-06-24T14:52:35.86+0530 [APP/TASK/deploy/0] OUT Detection of HDI version failed; root cause: HANA Database instance is stopped
+   2026-06-24T14:52:35.86+0530 [APP/TASK/deploy/0] OUT Deployment ended at 2026-06-24 09:22:35
+   2026-06-24T14:52:35.86+0530 [APP/TASK/deploy/0] ERR Error: Option parameter is not supported by the server; based on detected server version unknown
+   2026-06-24T14:52:35.86+0530 [APP/TASK/deploy/0] OUT (4s 432ms)
+   2026-06-24T14:52:35.88+0530 [APP/TASK/deploy/0] ERR npm notice
+   2026-06-24T14:52:35.88+0530 [APP/TASK/deploy/0] ERR npm notice New minor version of npm available! 11.12.1 -> 11.17.0
+   2026-06-24T14:52:35.88+0530 [APP/TASK/deploy/0] ERR npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0
+   2026-06-24T14:52:35.88+0530 [APP/TASK/deploy/0] ERR npm notice To update run: npm install -g npm@11.17.0
+   2026-06-24T14:52:35.88+0530 [APP/TASK/deploy/0] ERR npm notice
+   2026-06-24T14:52:35.95+0530 [APP/TASK/deploy/0] OUT Exit status 1
+   2026-06-24T14:52:37.15+0530 [CELL/0] OUT Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 140f2fb5-7312-4203-a030-5589013c7ea8
+   2026-06-24T14:52:37.15+0530 [CELL/0] OUT Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 140f2fb5-7312-4203-a030-5589013c7ea8
+   2026-06-24T14:52:39.80+0530 [CELL/0] OUT Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 140f2fb5-7312-4203-a030-5589013c7ea8
+   2026-06-24T14:52:43.99+0530 [CELL/0] OUT Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 creating container for instance fa7573ca-8d78-413c-ba8b-77bfa0ddf876
+   2026-06-24T14:52:44.86+0530 [CELL/0] OUT Security group rules were updated
+   2026-06-24T14:52:44.96+0530 [CELL/0] OUT Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully created container for instance fa7573ca-8d78-413c-ba8b-77bfa0ddf876
+   2026-06-24T14:52:51.03+0530 [APP/TASK/deploy/0] OUT Invoking pre-start scripts.
+   2026-06-24T14:52:51.25+0530 [APP/TASK/deploy/0] OUT Invoking start command.
+   2026-06-24T14:52:51.74+0530 [APP/TASK/deploy/0] OUT > start
+   2026-06-24T14:52:51.74+0530 [APP/TASK/deploy/0] OUT > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT VCAP_SERVICES:
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT {
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT "hana": [
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT {
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT "name": "projecttrackingsystem-db",
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT "label": "hana",
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT "plan": "hdi-shared",
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT "credentials": {
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT "schema": "18974C4F7A324A8280D9C05D4436068A",
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT "database_id": "98647733-a0f5-498e-8175-ae2266b5c57c",
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT "user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_RT",
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT "hdi_user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_DT"
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT },
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT "tags": [
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT "hana",
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT "database",
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT "relational"
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT ]
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT }
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT ]
+   2026-06-24T14:52:51.90+0530 [APP/TASK/deploy/0] OUT }
+   2026-06-24T14:52:56.23+0530 [APP/TASK/deploy/0] OUT @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1
+   2026-06-24T14:52:56.23+0530 [APP/TASK/deploy/0] OUT Deployment started at 2026-06-24 09:22:56
+   2026-06-24T14:52:56.23+0530 [APP/TASK/deploy/0] OUT Using hdb@2.29.4 for connection
+   2026-06-24T14:52:56.23+0530 [APP/TASK/deploy/0] OUT Detection of server version failed; root cause: HANA Database instance is stopped
+   2026-06-24T14:52:56.23+0530 [APP/TASK/deploy/0] OUT Detection of cloud version failed; root cause: HANA Database instance is stopped
+   2026-06-24T14:52:56.23+0530 [APP/TASK/deploy/0] OUT Detection of container API version failed; root cause: HANA Database instance is stopped
+   2026-06-24T14:52:56.23+0530 [APP/TASK/deploy/0] OUT Detection of HDI version failed; root cause: HANA Database instance is stopped
+   2026-06-24T14:52:56.23+0530 [APP/TASK/deploy/0] OUT Deployment ended at 2026-06-24 09:22:56
+   2026-06-24T14:52:56.23+0530 [APP/TASK/deploy/0] ERR Error: Option parameter is not supported by the server; based on detected server version unknown
+   2026-06-24T14:52:56.23+0530 [APP/TASK/deploy/0] OUT (4s 439ms)
+   2026-06-24T14:52:56.25+0530 [APP/TASK/deploy/0] ERR npm notice
+   2026-06-24T14:52:56.25+0530 [APP/TASK/deploy/0] ERR npm notice New minor version of npm available! 11.12.1 -> 11.17.0
+   2026-06-24T14:52:56.25+0530 [APP/TASK/deploy/0] ERR npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0
+   2026-06-24T14:52:56.25+0530 [APP/TASK/deploy/0] ERR npm notice To update run: npm install -g npm@11.17.0
+   2026-06-24T14:52:56.25+0530 [APP/TASK/deploy/0] ERR npm notice
+   2026-06-24T14:52:56.33+0530 [APP/TASK/deploy/0] OUT Exit status 1
+   2026-06-24T14:52:57.20+0530 [CELL/0] OUT Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 stopping instance fa7573ca-8d78-413c-ba8b-77bfa0ddf876
+   2026-06-24T14:52:57.20+0530 [CELL/0] OUT Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 destroying container for instance fa7573ca-8d78-413c-ba8b-77bfa0ddf876
+   2026-06-24T14:52:59.44+0530 [CELL/0] OUT Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully destroyed container for instance fa7573ca-8d78-413c-ba8b-77bfa0ddf876
+   2026-06-24T14:53:04.76+0530 [CELL/0] OUT Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 creating container for instance 6755375e-2fd3-4f4a-a71e-1098e502189a
+   2026-06-24T14:53:05.56+0530 [CELL/0] OUT Security group rules were updated
+   2026-06-24T14:53:05.94+0530 [CELL/0] OUT Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully created container for instance 6755375e-2fd3-4f4a-a71e-1098e502189a
+   2026-06-24T14:53:10.80+0530 [APP/TASK/deploy/0] OUT Invoking pre-start scripts.
+   2026-06-24T14:53:11.00+0530 [APP/TASK/deploy/0] OUT Invoking start command.
+   2026-06-24T14:53:11.46+0530 [APP/TASK/deploy/0] OUT > start
+   2026-06-24T14:53:11.46+0530 [APP/TASK/deploy/0] OUT > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT VCAP_SERVICES:
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT {
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT "hana": [
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT {
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT "name": "projecttrackingsystem-db",
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT "label": "hana",
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT "plan": "hdi-shared",
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT "credentials": {
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT "schema": "18974C4F7A324A8280D9C05D4436068A",
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT "database_id": "98647733-a0f5-498e-8175-ae2266b5c57c",
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT "user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_RT",
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT "hdi_user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_DT"
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT },
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT "tags": [
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT "hana",
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT "database",
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT "relational"
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT ]
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT }
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT ]
+   2026-06-24T14:53:11.62+0530 [APP/TASK/deploy/0] OUT }
+   2026-06-24T14:53:15.97+0530 [APP/TASK/deploy/0] OUT @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1
+   2026-06-24T14:53:15.97+0530 [APP/TASK/deploy/0] OUT Deployment started at 2026-06-24 09:23:15
+   2026-06-24T14:53:15.97+0530 [APP/TASK/deploy/0] OUT Using hdb@2.29.4 for connection
+   2026-06-24T14:53:15.97+0530 [APP/TASK/deploy/0] OUT Detection of server version failed; root cause: HANA Database instance is stopped
+   2026-06-24T14:53:15.97+0530 [APP/TASK/deploy/0] OUT Detection of cloud version failed; root cause: HANA Database instance is stopped
+   2026-06-24T14:53:15.97+0530 [APP/TASK/deploy/0] OUT Detection of container API version failed; root cause: HANA Database instance is stopped
+   2026-06-24T14:53:15.97+0530 [APP/TASK/deploy/0] OUT Detection of HDI version failed; root cause: HANA Database instance is stopped
+   2026-06-24T14:53:15.97+0530 [APP/TASK/deploy/0] OUT Deployment ended at 2026-06-24 09:23:15
+   2026-06-24T14:53:15.97+0530 [APP/TASK/deploy/0] ERR Error: Option parameter is not supported by the server; based on detected server version unknown
+   2026-06-24T14:53:15.97+0530 [APP/TASK/deploy/0] OUT (4s 462ms)
+   2026-06-24T14:53:16.01+0530 [APP/TASK/deploy/0] ERR npm notice
+   2026-06-24T14:53:16.01+0530 [APP/TASK/deploy/0] ERR npm notice New minor version of npm available! 11.12.1 -> 11.17.0
+   2026-06-24T14:53:16.01+0530 [APP/TASK/deploy/0] ERR npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0
+   2026-06-24T14:53:16.01+0530 [APP/TASK/deploy/0] ERR npm notice To update run: npm install -g npm@11.17.0
+   2026-06-24T14:53:16.01+0530 [APP/TASK/deploy/0] ERR npm notice
+   2026-06-24T14:53:16.12+0530 [APP/TASK/deploy/0] OUT Exit status 1
+   2026-06-24T14:53:17.04+0530 [CELL/0] OUT Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 stopping instance 6755375e-2fd3-4f4a-a71e-1098e502189a
+   2026-06-24T14:53:17.04+0530 [CELL/0] OUT Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 destroying container for instance 6755375e-2fd3-4f4a-a71e-1098e502189a
+   2026-06-24T14:53:19.77+0530 [CELL/0] OUT Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully destroyed container for instance 6755375e-2fd3-4f4a-a71e-1098e502189a

@@ -1,0 +1,487 @@
+<mvc:View
+controllerName="projecttracking.projecttracking.ext.dashboard.Dashboard"
+xmlns:mvc="sap.ui.core.mvc"
+xmlns="sap.m"
+xmlns:core="sap.ui.core"
+xmlns:viz="sap.viz.ui5.controls"
+xmlns:viz.data="sap.viz.ui5.data"
+xmlns:viz.feeds="sap.viz.ui5.controls.common.feeds">
+
+
+<Page
+    id="dashboardPage"
+    title="Executive Dashboard">
+
+    <content>
+
+        <VBox class="sapUiMediumMargin">
+
+           <VBox class="sapUiMediumMarginBottom">
+
+
+<Title
+    text="🚀 Project Tracking System"
+    level="H1" />
+
+<Text
+    text="Executive AI-Powered Project Management Dashboard" />
+
+
+</VBox>
+
+
+                <HBox
+ class="sapUiSmallMarginBottom"
+ justifyContent="SpaceBetween">
+
+
+<ObjectStatus
+    text="🟢 Live Dashboard (Auto Refresh: 30 sec)"
+    state="Success" />
+
+<Text
+    text="{dashboard>/lastRefresh}" />
+
+
+</HBox>
+
+
+            <Toolbar class="sapUiSmallMarginTop">
+
+                <Title text="Select Project" />
+
+                <Select
+                    id="projectFilter"
+                    width="250px"
+                    change=".onProjectChange">
+
+                    <items>
+
+                        <core:Item
+                            key="ALL"
+                            text="All Projects" />
+
+                        <core:Item
+                            key="Project A"
+                            text="Project A" />
+
+                        <core:Item
+                            key="Project B"
+                            text="Project B" />
+
+                    </items>
+
+                </Select>
+
+            </Toolbar>
+
+            <SearchField
+    id="projectSearch"
+    width="300px"
+    placeholder="Search Project A / Project B"
+    liveChange=".onProjectSearch"
+    class="sapUiSmallMarginTop" />
+
+            <Button
+    id="themeBtn"
+    text="🌙 Toggle Theme"
+    type="Transparent"
+    press=".onToggleTheme"
+    class="sapUiSmallMarginTop" />
+
+            <HBox>
+
+                <Button
+                    text="Export Dashboard Data"
+                    type="Emphasized"
+                    press=".onExportExcel" />
+
+                <Button
+                    text="Download PDF Report"
+                    type="Accept"
+                    press=".onDownloadPDF"
+                    class="sapUiTinyMarginBegin" />
+
+                    <Button
+    text="🔄 Refresh Dashboard"
+    type="Ghost"
+    press=".onRefreshDashboard"
+    class="sapUiTinyMarginBegin" />
+
+    
+
+   
+
+
+    <HBox class="sapUiSmallMarginBottom">
+
+    <ObjectStatus
+        text="🔔 Alerts (1)"
+        state="Warning" />
+
+    <ObjectStatus
+        text="🔴 High Risk : 1"
+        state="Error"
+        class="sapUiTinyMarginBegin" />
+
+</HBox>
+
+            </HBox>
+
+            <HBox
+                justifyContent="SpaceAround"
+                wrap="Wrap">
+
+                <GenericTile header="Total Budget">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/totalBudget}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Actual Cost">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/totalActualCost}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Revenue">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/totalRevenue}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Profit">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/totalProfit}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Total Projects">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/totalProjects}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Risk Projects">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/riskProjects}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Forecast Cost">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/forecastCost}" />
+                    </TileContent>
+                </GenericTile>
+
+            </HBox>
+
+            <Toolbar class="sapUiMediumMarginTop">
+                <Title text="Executive Summary" />
+            </Toolbar>
+
+            <HBox
+                justifyContent="SpaceAround"
+                wrap="Wrap">
+
+                <GenericTile header="Average Margin">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/executive/avgMargin}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Revenue">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/executive/totalRevenue}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Profit">
+                    <TileContent>
+                        <NumericContent value="{dashboard>/executive/totalProfit}" />
+                    </TileContent>
+                </GenericTile>
+
+            </HBox>
+
+            <Toolbar class="sapUiMediumMarginTop">
+                <Title text="Budget Forecasts" />
+            </Toolbar>
+
+            <List items="{dashboard>/forecasts}">
+                <StandardListItem
+                    title="{dashboard>projectName}"
+                    description="{dashboard>riskStatus}" />
+            </List>
+
+            <Toolbar class="sapUiMediumMarginTop">
+                <Title text="Top Costly Resources" />
+            </Toolbar>
+
+            <List items="{dashboard>/resources}">
+                <StandardListItem
+                    title="{dashboard>resourceName}"
+                    description="{dashboard>dailyCost}" />
+            </List>
+
+            <Toolbar class="sapUiMediumMarginTop">
+                <Title text="CR Suggestions" />
+            </Toolbar>
+
+            <List items="{dashboard>/crSuggestions}">
+                <StandardListItem
+                    title="{dashboard>projectName}"
+                    description="{dashboard>suggestedCRAmount}" />
+            </List>
+
+
+            <!-- PIE CHART -->
+
+            <Toolbar class="sapUiMediumMarginTop">
+                <Title text="Revenue vs Cost Analysis" />
+            </Toolbar>
+
+            <viz:VizFrame
+                id="pieChart"
+                vizType="pie"
+                width="100%"
+                height="400px">
+
+                <viz:dataset>
+                    <viz.data:FlattenedDataset
+                        data="{chart>/costRevenue}">
+
+                        <viz.data:dimensions>
+                            <viz.data:DimensionDefinition
+                                name="Type"
+                                value="{chart>Type}" />
+                        </viz.data:dimensions>
+
+                        <viz.data:measures>
+                            <viz.data:MeasureDefinition
+                                name="Amount"
+                                value="{chart>Amount}" />
+                        </viz.data:measures>
+
+                    </viz.data:FlattenedDataset>
+                </viz:dataset>
+
+                <viz:feeds>
+
+                    <viz.feeds:FeedItem
+                        uid="size"
+                        type="Measure"
+                        values="Amount" />
+
+                    <viz.feeds:FeedItem
+                        uid="color"
+                        type="Dimension"
+                        values="Type" />
+
+                </viz:feeds>
+
+            </viz:VizFrame>
+
+            <!-- RESOURCE UTILIZATION -->
+
+            <Toolbar class="sapUiMediumMarginTop">
+                <Title text="Resource Utilization" />
+            </Toolbar>
+
+            <viz:VizFrame
+                id="barChart"
+                vizType="column"
+                width="100%"
+                height="400px">
+
+                <viz:dataset>
+                    <viz.data:FlattenedDataset
+                        data="{chart>/resourceUtilization}">
+
+                        <viz.data:dimensions>
+                            <viz.data:DimensionDefinition
+                                name="Resource"
+                                value="{chart>Resource}" />
+                        </viz.data:dimensions>
+
+                        <viz.data:measures>
+                            <viz.data:MeasureDefinition
+                                name="Utilization"
+                                value="{chart>Utilization}" />
+                        </viz.data:measures>
+
+                    </viz.data:FlattenedDataset>
+                </viz:dataset>
+
+                <viz:feeds>
+
+                    <viz.feeds:FeedItem
+                        uid="valueAxis"
+                        type="Measure"
+                        values="Utilization" />
+
+                    <viz.feeds:FeedItem
+                        uid="categoryAxis"
+                        type="Dimension"
+                        values="Resource" />
+
+                </viz:feeds>
+
+            </viz:VizFrame>
+
+            <!-- WHAT IF SIMULATION -->
+
+            <Toolbar class="sapUiMediumMarginTop">
+                <Title text="What-If Simulation" />
+            </Toolbar>
+
+            <HBox
+                justifyContent="SpaceAround"
+                wrap="Wrap">
+
+                <GenericTile header="Current Cost">
+                    <TileContent>
+                        <NumericContent
+                            value="{dashboard>/scenario/currentCost}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Optimized Cost">
+                    <TileContent>
+                        <NumericContent
+                            value="{dashboard>/scenario/optimizedCost}" />
+                    </TileContent>
+                </GenericTile>
+
+                <GenericTile header="Savings">
+                    <TileContent>
+                        <NumericContent
+                            value="{dashboard>/scenario/savings}" />
+                    </TileContent>
+                </GenericTile>
+
+            </HBox>
+
+            <Panel
+                expandable="true"
+                expanded="true"
+                headerText="Optimization Recommendation">
+
+                <Text
+                    text="{dashboard>/scenario/recommendation}" />
+
+            </Panel>
+
+            <!-- RISK SEVERITY DASHBOARD -->
+
+            <Toolbar class="sapUiMediumMarginTop">
+                <Title text="Risk Severity Dashboard" />
+            </Toolbar>
+
+            <viz:VizFrame
+                id="riskChart"
+                vizType="column"
+                width="100%"
+                height="400px">
+
+                <viz:dataset>
+                    <viz.data:FlattenedDataset
+                        data="{chart>/riskSeverity}">
+
+                        <viz.data:dimensions>
+                            <viz.data:DimensionDefinition
+                                name="Severity"
+                                value="{chart>Severity}" />
+                        </viz.data:dimensions>
+
+                        <viz.data:measures>
+                            <viz.data:MeasureDefinition
+                                name="Count"
+                                value="{chart>Count}" />
+                        </viz.data:measures>
+
+                    </viz.data:FlattenedDataset>
+                </viz:dataset>
+
+                <viz:feeds>
+
+                    <viz.feeds:FeedItem
+                        uid="valueAxis"
+                        type="Measure"
+                        values="Count" />
+
+                    <viz.feeds:FeedItem
+                        uid="categoryAxis"
+                        type="Dimension"
+                        values="Severity" />
+
+                </viz:feeds>
+
+            </viz:VizFrame>
+
+            <!-- LIVE RISK ALERTS -->
+
+            <Panel
+                headerText="Live Risk Alerts"
+                expandable="true"
+                expanded="true"
+                class="sapUiMediumMarginTop">
+
+                <List items="{dashboard>/riskAlerts}">
+
+                    <ObjectListItem
+                        title="{dashboard>alertType}"
+                        number="{dashboard>severity}"
+                        numberState="Error">
+
+                        <firstStatus>
+
+                            <ObjectStatus
+                                text="{dashboard>message}" />
+
+                        </firstStatus>
+
+                    </ObjectListItem>
+
+                </List>
+
+            </Panel>
+
+            <Panel
+ headerText="AI Recommendations"
+ expandable="true"
+ expanded="true"
+ class="sapUiMediumMarginTop">
+
+
+<List items="{dashboard>/aiInsights}">
+
+    <ObjectListItem
+        title="{dashboard>insightType}"
+        number="{dashboard>estimatedSavings}"
+        numberUnit="Savings">
+
+        <firstStatus>
+
+            <ObjectStatus
+                text="{dashboard>recommendation}"
+                state="Success" />
+
+        </firstStatus>
+
+    </ObjectListItem>
+
+</List>
+
+
+</Panel>
+
+
+        </VBox>
+
+    </content>
+
+</Page>
+
+
+</mvc:View>

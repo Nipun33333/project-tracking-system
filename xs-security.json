@@ -1,0 +1,31 @@
+{
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.Leadership",
+      "description": "Leadership"
+    },
+    {
+      "name": "$XSAPPNAME.PM",
+      "description": "PM"
+    }
+  ],
+  "attributes": [],
+  "role-templates": [
+    {
+      "name": "Leadership",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.Leadership"
+      ],
+      "attribute-references": []
+    },
+    {
+      "name": "PM",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.PM"
+      ],
+      "attribute-references": []
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+"costRevenue": [
+{
+"Type": "Revenue",
+"Amount": 500000
+},
+{
+"Type": "Cost",
+"Amount": 150000
+}
+],
+
+"resourceUtilization": [
+{
+"Resource": "Rahul",
+"Utilization": 85
+},
+{
+"Resource": "Priya",
+"Utilization": 70
+},
+{
+"Resource": "Amit",
+"Utilization": 95
+}
+],
+
+"riskSeverity": [
+{
+"Severity": "High",
+"Count": 2
+},
+{
+"Severity": "Medium",
+"Count": 3
+},
+{
+"Severity": "Low",
+"Count": 5
+}
+]
+}

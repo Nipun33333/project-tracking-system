@@ -1,0 +1,194 @@
+_schema-version: 3.3.0
+ID: projecttrackingsystem
+description: Project Tracking System CAP Application
+version: 1.0.0
+
+modules:
+  - name: projecttrackingsystem-srv
+    type: nodejs
+    path: gen/srv
+    parameters:
+      buildpack: nodejs_buildpack
+      instances: 1
+    build-parameters:
+      builder: npm-ci
+    provides:
+      - name: srv-api
+        properties:
+          srv-url: ${default-url}
+    requires:
+      - name: projecttrackingsystem-auth
+      - name: projecttrackingsystem-destination
+      - name: projecttrackingsystem-db
+
+  - name: projecttrackingsystem-router
+    type: nodejs
+    path: app/router
+    parameters:
+      buildpack: nodejs_buildpack
+      memory: 256M
+      disk-quota: 512M
+      routes:
+        - route: ${org}-${space}-projecttrackingsystem-router.${default-domain}
+    build-parameters:
+      builder: custom
+      commands:
+        - npm install
+        - node copy-ui.js
+    requires:
+      - name: projecttrackingsystem-auth
+      - name: projecttrackingsystem-destination
+      - name: srv-api
+        group: destinations
+        properties:
+          name: srv-api
+          url: ~{srv-url}
+          forwardAuthToken: true
+
+  - name: projecttrackingsystem-db-deployer
+    type: hdb
+    path: gen/db
+    parameters:
+      buildpack: nodejs_buildpack
+    requires:
+      - name: projecttrackingsystem-db
+
+  - name: projecttrackingsystemprojecttracking
+    type: html5
+    path: app/projecttracking
+    build-parameters:
+      builder: custom
+      build-result: dist
+      commands:
+        - npm install
+        - npm run build:cf
+      supported-platforms: []
+
+  - name: projecttrackingsystem-app-deployer
+    type: com.sap.application.content
+    path: gen
+    requires:
+      - name: projecttrackingsystem-html5-repo-host
+        parameters:
+          content-target: true
+      - name: projecttrackingsystem-auth
+      - name: srv-api
+    build-parameters:
+      build-result: app/
+      requires:
+        - name: projecttrackingsystemprojecttracking
+          artifacts:
+            - projecttrackingprojecttracking.zip
+          target-path: app/
+
+  - name: projecttrackingsystem-destination-content
+    type: com.sap.application.content
+    requires:
+      - name: projecttrackingsystem-destination
+        parameters:
+          content-target: true
+      - name: projecttrackingsystem-html5-repo-host
+        parameters:
+          service-key:
+            name: projecttrackingsystem-html5-repo-host-key
+      - name: projecttrackingsystem-auth
+        parameters:
+          service-key:
+            name: projecttrackingsystem-auth-key
+    parameters:
+      content:
+        instance:
+          existing_destinations_policy: update
+          destinations:
+            - Name: projecttrackingsystem_html_repo_host
+              ServiceInstanceName: projecttrackingsystem-html5-service
+              ServiceKeyName: projecttrackingsystem-html5-repo-host-key
+              sap.cloud.service: projecttrackingsystem
+
+            - Name: projecttrackingsystem_uaa
+              Authentication: OAuth2UserTokenExchange
+              ServiceInstanceName: projecttrackingsystem-xsuaa-service
+              ServiceKeyName: projecttrackingsystem-auth-key
+              sap.cloud.service: projecttrackingsystem
+
+    build-parameters:
+      no-source: true
+
+resources:
+
+  - name: projecttrackingsystem-auth
+    type: org.cloudfoundry.managed-service
+    parameters:
+      service: xsuaa
+      service-plan: application
+      service-name: projecttrackingsystem-xsuaa-service
+      path: ./xs-security.json
+      config:
+        tenant-mode: dedicated
+        xsappname: projecttrackingsystem-${org}-${space}
+        oauth2-configuration:
+          credential-types:
+            - binding-secret
+            - x509
+
+        role-collections:
+          - name: Leadership (projecttrackingsystem ${org}-${space})
+            description: generated
+            role-template-references:
+              - $XSAPPNAME.Leadership
+
+          - name: PM (projecttrackingsystem ${org}-${space})
+            description: generated
+            role-template-references:
+              - $XSAPPNAME.PM
+
+  - name: projecttrackingsystem-destination
+    type: org.cloudfoundry.managed-service
+    requires:
+      - name: srv-api
+    parameters:
+      service: destination
+      service-plan: lite
+      config:
+        HTML5Runtime_enabled: true
+        init_data:
+          instance:
+            existing_destinations_policy: update
+            destinations:
+              - Name: ui5
+                Authentication: NoAuthentication
+                ProxyType: Internet
+                Type: HTTP
+                URL: https://ui5.sap.com
+
+              - Name: srv-api
+                Authentication: NoAuthentication
+                HTML5.DynamicDestination: true
+                HTML5.ForwardAuthToken: true
+                ProxyType: Internet
+                Type: HTTP
+                URL: ~{srv-api/srv-url}
+
+  - name: projecttrackingsystem-html5-repo-host
+    type: org.cloudfoundry.managed-service
+    parameters:
+      service: html5-apps-repo
+      service-plan: app-host
+      service-name: projecttrackingsystem-html5-service
+
+  - name: projecttrackingsystem-db
+    type: com.sap.xs.hdi-container
+    parameters:
+      service: hana
+      service-plan: hdi-shared
+
+parameters:
+  deploy_mode: html5-repo
+  enable-parallel-deployments: true
+
+build-parameters:
+  before-all:
+    - builder: custom
+      commands:
+        - npm.cmd install
+        - npx.cmd cds build --production

@@ -1,0 +1,816 @@
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:10.934473] Updated app with guid 5c727d0a-7144-4211-9fde-81989a0365b9 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:11.045326] Updating process: "web" (STDOUT, API)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:20.168788] Uploading app package for app with guid 5c727d0a-7144-4211-9fde-81989a0365b9 (STDOUT, API)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:20.350160] Updated app with guid 5c727d0a-7144-4211-9fde-81989a0365b9 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:30.338960] Creating build for app with guid 5c727d0a-7144-4211-9fde-81989a0365b9 (STDOUT, API)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:30.810156] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:30.857148] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:30.857243] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 2ea21c10-310c-4bba-9492-5e094ffd3931 (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:31.693692] Security group rules were updated (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:31.784519] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 2ea21c10-310c-4bba-9492-5e094ffd3931 (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:32.263039] Downloading app package... (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:32.263083] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:32.399496] Downloaded build artifacts cache (224B) (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:32.657928] Downloaded app package (2.3M) (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:32.775743] -----> Nodejs Buildpack version 1.9.1 (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:32.923282] -----> Bootstrapping python (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:32.923312] -----> Installing python 3.13.13 (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:32.923382] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/268a5e3743d51a14b86ea9da64439307/python_3.13.13_linux_x64_cflinuxfs4_8311abbf.tgz] (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:37.826839] -----> Installing binaries (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:37.827017] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:37.827035] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:37.827078] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:37.827221] -----> Installing node 24.15.0 (STDOUT, STG)#
+#2026 06 24 09:21:39.939#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16115#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:37.827451] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/6441e97e6386f47ec4c16cfdf8db0a17/node_24.15.0_linux_x64_cflinuxfs4_1a62d98b.tgz] (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.526042] Using default npm version: 11.12.1 (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.526075] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.526250] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/e4fe26756e9984a665478d350474fa2e/yarn_1.22.22_linux_noarch_any-stack_b6132b86.tgz] (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.934880] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.934917] -----> Creating runtime environment (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937608] NODE_ENV=production (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937643] NODE_HOME=/tmp/contents4056326904/deps/0/node (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937696] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937718] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937859] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937888] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937892] -----> Building dependencies (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937897] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937899] Rebuilding any native modules (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:41.489641] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:41.552123] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:42.019446] up to date in 383ms (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:42.019643] 4 packages are looking for funding (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:42.019750] run `npm fund` for details (STDOUT, STG)#
+#2026 06 24 09:21:50.163#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16131#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:42.676180] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 06 24 09:22:00.310#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10469#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:51.905804] Exit status 0 (STDOUT, STG)#
+#2026 06 24 09:22:00.310#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10469#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:51.905865] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 06 24 09:22:00.310#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10469#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:51.905907] Uploading droplet... (STDOUT, STG)#
+#2026 06 24 09:22:00.310#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10469#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:51.905951] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 06 24 09:22:00.310#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10469#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:51.927447] Uploaded build artifacts cache (224B) (STDOUT, STG)#
+#2026 06 24 09:22:00.310#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10469#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:52.658943] Creating droplet for app with guid 5c727d0a-7144-4211-9fde-81989a0365b9 (STDOUT, API)#
+#2026 06 24 09:22:00.310#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10469#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:55.721995] Uploaded droplet (58.6M) (STDOUT, STG)#
+#2026 06 24 09:22:00.310#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10469#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:55.741398] Uploading complete (STDOUT, STG)#
+#2026 06 24 09:22:00.310#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10469#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:56.251878] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 2ea21c10-310c-4bba-9492-5e094ffd3931 (STDOUT, STG)#
+#2026 06 24 09:22:00.310#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10469#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:56.251918] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 2ea21c10-310c-4bba-9492-5e094ffd3931 (STDOUT, STG)#
+#2026 06 24 09:22:00.310#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10469#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:56.307232] Staging complete for build 2ea21c10-310c-4bba-9492-5e094ffd3931 (STDOUT, API)#
+#2026 06 24 09:22:00.310#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10469#
+[PollStageAppStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:58.860742] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 2ea21c10-310c-4bba-9492-5e094ffd3931 (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:10.934473] Updated app with guid 5c727d0a-7144-4211-9fde-81989a0365b9 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:11.045326] Updating process: "web" (STDOUT, API)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:20.168788] Uploading app package for app with guid 5c727d0a-7144-4211-9fde-81989a0365b9 (STDOUT, API)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:20.350160] Updated app with guid 5c727d0a-7144-4211-9fde-81989a0365b9 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:30.338960] Creating build for app with guid 5c727d0a-7144-4211-9fde-81989a0365b9 (STDOUT, API)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:30.810156] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:30.857148] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:30.857243] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 2ea21c10-310c-4bba-9492-5e094ffd3931 (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:31.693692] Security group rules were updated (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:31.784519] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 2ea21c10-310c-4bba-9492-5e094ffd3931 (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:32.263039] Downloading app package... (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:32.263083] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:32.399496] Downloaded build artifacts cache (224B) (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:32.657928] Downloaded app package (2.3M) (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:32.775743] -----> Nodejs Buildpack version 1.9.1 (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:32.923282] -----> Bootstrapping python (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:32.923312] -----> Installing python 3.13.13 (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:32.923382] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/268a5e3743d51a14b86ea9da64439307/python_3.13.13_linux_x64_cflinuxfs4_8311abbf.tgz] (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:37.826839] -----> Installing binaries (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:37.827017] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:37.827035] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:37.827078] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:37.827221] -----> Installing node 24.15.0 (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:37.827451] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/6441e97e6386f47ec4c16cfdf8db0a17/node_24.15.0_linux_x64_cflinuxfs4_1a62d98b.tgz] (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.526042] Using default npm version: 11.12.1 (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.526075] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.526250] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/e4fe26756e9984a665478d350474fa2e/yarn_1.22.22_linux_noarch_any-stack_b6132b86.tgz] (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.934880] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.934917] -----> Creating runtime environment (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937608] NODE_ENV=production (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937643] NODE_HOME=/tmp/contents4056326904/deps/0/node (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937696] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937718] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937859] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937888] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937892] -----> Building dependencies (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937897] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:40.937899] Rebuilding any native modules (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:41.489641] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:41.552123] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:42.019446] up to date in 383ms (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:42.019643] 4 packages are looking for funding (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:42.019750] run `npm fund` for details (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:42.676180] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:51.905804] Exit status 0 (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:51.905865] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:51.905907] Uploading droplet... (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:51.905951] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:51.927447] Uploaded build artifacts cache (224B) (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:52.658943] Creating droplet for app with guid 5c727d0a-7144-4211-9fde-81989a0365b9 (STDOUT, API)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:55.721995] Uploaded droplet (58.6M) (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:55.741398] Uploading complete (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:56.251878] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 2ea21c10-310c-4bba-9492-5e094ffd3931 (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:56.251918] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 2ea21c10-310c-4bba-9492-5e094ffd3931 (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:56.307232] Staging complete for build 2ea21c10-310c-4bba-9492-5e094ffd3931 (STDOUT, API)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:21:58.860742] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 2ea21c10-310c-4bba-9492-5e094ffd3931 (STDOUT, STG)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:00.392720] Updated app with guid 5c727d0a-7144-4211-9fde-81989a0365b9 ({:droplet_guid=>"5baca409-a80d-4718-a167-752d2fc66b0a"}) (STDOUT, API)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:01.063754] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance df56f431-650e-47fe-af02-2fb4d3d1f76f (STDOUT, CELL)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:01.932974] Security group rules were updated (STDOUT, CELL)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:02.041598] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance df56f431-650e-47fe-af02-2fb4d3d1f76f (STDOUT, CELL)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:07.847616] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.051563] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.543669] > start (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.543725] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.711443] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.711970] { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.711984] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.711988] { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.711998] "name": "projecttrackingsystem-db", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.712001] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.712008] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.712010] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.712013] "schema": "18974C4F7A324A8280D9C05D4436068A", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.712015] "database_id": "98647733-a0f5-498e-8175-ae2266b5c57c", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.712018] "user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_RT", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.712025] "hdi_user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_DT" (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.712028] }, (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.712030] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.712036] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.712038] "database", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.712040] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.712043] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.712045] } (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.712049] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:10.530#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16144#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:08.712051] } (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.056379] @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.056444] Deployment started at 2026-06-24 09:22:13 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.056722] Using hdb@2.29.4 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.056744] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.056826] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.056884] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.056947] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.057483] Deployment ended at 2026-06-24 09:22:13 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.057722] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.057959] (4s 469ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.072727] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.072758] npm notice New minor version of npm available! 11.12.1 -> 11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.072762] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.072765] npm notice To update run: npm install -g npm@11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.072768] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.143065] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.638641] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance df56f431-650e-47fe-af02-2fb4d3d1f76f (STDOUT, CELL)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.638688] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance df56f431-650e-47fe-af02-2fb4d3d1f76f (STDOUT, CELL)#
+#2026 06 24 09:22:20.588#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16140#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:16.576370] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance df56f431-650e-47fe-af02-2fb4d3d1f76f (STDOUT, CELL)#
+#2026 06 24 09:22:30.735#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.056379] @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:30.735#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.056444] Deployment started at 2026-06-24 09:22:13 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:30.735#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.056722] Using hdb@2.29.4 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:30.735#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.056744] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:30.735#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.056826] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:30.735#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.056884] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:30.735#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.056947] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:30.735#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.057483] Deployment ended at 2026-06-24 09:22:13 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:30.735#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.057722] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:30.735#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.057959] (4s 469ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:30.735#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.072727] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:30.735#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.072758] npm notice New minor version of npm available! 11.12.1 -> 11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:30.735#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.072762] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:30.735#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.072765] npm notice To update run: npm install -g npm@11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:30.735#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.072768] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:30.736#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.143065] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:30.736#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.638641] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance df56f431-650e-47fe-af02-2fb4d3d1f76f (STDOUT, CELL)#
+#2026 06 24 09:22:30.736#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:13.638688] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance df56f431-650e-47fe-af02-2fb4d3d1f76f (STDOUT, CELL)#
+#2026 06 24 09:22:30.736#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:16.576370] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance df56f431-650e-47fe-af02-2fb4d3d1f76f (STDOUT, CELL)#
+#2026 06 24 09:22:30.736#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:22.434275] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 140f2fb5-7312-4203-a030-5589013c7ea8 (STDOUT, CELL)#
+#2026 06 24 09:22:30.736#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:23.379381] Security group rules were updated (STDOUT, CELL)#
+#2026 06 24 09:22:30.736#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10490#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:23.475679] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 140f2fb5-7312-4203-a030-5589013c7ea8 (STDOUT, CELL)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:30.550784] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:30.761581] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.382166] > start (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.382197] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.545652] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546254] { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546277] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546280] { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546284] "name": "projecttrackingsystem-db", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546287] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546290] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546292] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546295] "schema": "18974C4F7A324A8280D9C05D4436068A", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546298] "database_id": "98647733-a0f5-498e-8175-ae2266b5c57c", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546302] "user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_RT", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546305] "hdi_user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_DT" (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546307] }, (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546309] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546311] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546313] "database", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546335] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546337] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546339] } (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546341] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546342] } (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.864259] @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.864290] Deployment started at 2026-06-24 09:22:35 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.864459] Using hdb@2.29.4 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.864476] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.864510] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.864523] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.864565] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.865321] Deployment ended at 2026-06-24 09:22:35 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.865499] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.865694] (4s 432ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.882422] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.882455] npm notice New minor version of npm available! 11.12.1 -> 11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.882459] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.882463] npm notice To update run: npm install -g npm@11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.882465] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.951047] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:37.158437] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 140f2fb5-7312-4203-a030-5589013c7ea8 (STDOUT, CELL)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:37.158480] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 140f2fb5-7312-4203-a030-5589013c7ea8 (STDOUT, CELL)#
+#2026 06 24 09:22:40.759#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16163#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:39.809168] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 140f2fb5-7312-4203-a030-5589013c7ea8 (STDOUT, CELL)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:30.550784] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:30.761581] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.382166] > start (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.382197] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.545652] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546254] { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546277] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546280] { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546284] "name": "projecttrackingsystem-db", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546287] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546290] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546292] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546295] "schema": "18974C4F7A324A8280D9C05D4436068A", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546298] "database_id": "98647733-a0f5-498e-8175-ae2266b5c57c", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546302] "user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_RT", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546305] "hdi_user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_DT" (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546307] }, (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546309] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546311] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546313] "database", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546335] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546337] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546339] } (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546341] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:31.546342] } (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.864259] @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.864290] Deployment started at 2026-06-24 09:22:35 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.864459] Using hdb@2.29.4 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.864476] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.864510] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.864523] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.864565] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.865321] Deployment ended at 2026-06-24 09:22:35 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.865499] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.865694] (4s 432ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.882422] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.882455] npm notice New minor version of npm available! 11.12.1 -> 11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.882459] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.882463] npm notice To update run: npm install -g npm@11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.882465] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:35.951047] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:37.158437] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 140f2fb5-7312-4203-a030-5589013c7ea8 (STDOUT, CELL)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:37.158480] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 140f2fb5-7312-4203-a030-5589013c7ea8 (STDOUT, CELL)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:39.809168] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 140f2fb5-7312-4203-a030-5589013c7ea8 (STDOUT, CELL)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:43.998468] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 creating container for instance fa7573ca-8d78-413c-ba8b-77bfa0ddf876 (STDOUT, CELL)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:44.868652] Security group rules were updated (STDOUT, CELL)#
+#2026 06 24 09:22:51.065#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-10498#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:44.968684] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully created container for instance fa7573ca-8d78-413c-ba8b-77bfa0ddf876 (STDOUT, CELL)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.031702] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.259620] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.749127] > start (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.749159] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907222] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907750] { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907766] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907770] { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907774] "name": "projecttrackingsystem-db", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907777] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907780] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907782] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907785] "schema": "18974C4F7A324A8280D9C05D4436068A", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907788] "database_id": "98647733-a0f5-498e-8175-ae2266b5c57c", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907791] "user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_RT", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907799] "hdi_user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_DT" (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907801] }, (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907803] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907805] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907808] "database", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907810] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907812] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907818] } (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907823] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907826] } (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.235486] @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.235530] Deployment started at 2026-06-24 09:22:56 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.235795] Using hdb@2.29.4 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.235811] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.235967] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.235980] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.236018] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.236481] Deployment ended at 2026-06-24 09:22:56 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.236651] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.236820] (4s 439ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.253152] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.253180] npm notice New minor version of npm available! 11.12.1 -> 11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.253182] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.253186] npm notice To update run: npm install -g npm@11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.253189] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.335373] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:57.202361] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 stopping instance fa7573ca-8d78-413c-ba8b-77bfa0ddf876 (STDOUT, CELL)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:57.202405] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 destroying container for instance fa7573ca-8d78-413c-ba8b-77bfa0ddf876 (STDOUT, CELL)#
+#2026 06 24 09:23:01.626#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16177#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:59.441368] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully destroyed container for instance fa7573ca-8d78-413c-ba8b-77bfa0ddf876 (STDOUT, CELL)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.031702] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.259620] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.749127] > start (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.749159] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907222] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907750] { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907766] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907770] { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907774] "name": "projecttrackingsystem-db", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907777] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907780] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907782] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907785] "schema": "18974C4F7A324A8280D9C05D4436068A", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907788] "database_id": "98647733-a0f5-498e-8175-ae2266b5c57c", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907791] "user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_RT", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907799] "hdi_user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_DT" (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907801] }, (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907803] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907805] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907808] "database", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907810] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907812] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907818] } (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907823] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:51.907826] } (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.235486] @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.235530] Deployment started at 2026-06-24 09:22:56 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.235795] Using hdb@2.29.4 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.235811] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.235967] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.235980] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.236018] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.236481] Deployment ended at 2026-06-24 09:22:56 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.236651] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.236820] (4s 439ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.253152] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.253180] npm notice New minor version of npm available! 11.12.1 -> 11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.253182] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.253186] npm notice To update run: npm install -g npm@11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.253189] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:56.335373] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:57.202361] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 stopping instance fa7573ca-8d78-413c-ba8b-77bfa0ddf876 (STDOUT, CELL)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:57.202405] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 destroying container for instance fa7573ca-8d78-413c-ba8b-77bfa0ddf876 (STDOUT, CELL)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:22:59.441368] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully destroyed container for instance fa7573ca-8d78-413c-ba8b-77bfa0ddf876 (STDOUT, CELL)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:04.762329] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 creating container for instance 6755375e-2fd3-4f4a-a71e-1098e502189a (STDOUT, CELL)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:05.563830] Security group rules were updated (STDOUT, CELL)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:05.940271] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully created container for instance 6755375e-2fd3-4f4a-a71e-1098e502189a (STDOUT, CELL)#
+#2026 06 24 09:23:11.376#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16181#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:10.802543] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.006966] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.466195] > start (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.466239] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629207] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629801] { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629825] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629829] { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629833] "name": "projecttrackingsystem-db", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629841] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629845] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629848] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629851] "schema": "18974C4F7A324A8280D9C05D4436068A", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629854] "database_id": "98647733-a0f5-498e-8175-ae2266b5c57c", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629857] "user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_RT", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629861] "hdi_user": "18974C4F7A324A8280D9C05D4436068A_71JY955UV0A940ODPWP4Q3WCT_DT" (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629864] }, (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629866] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629874] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629876] "database", (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629878] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629881] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629883] } (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629885] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:11.629887] } (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:15.974969] @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:15.975013] Deployment started at 2026-06-24 09:23:15 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:15.975359] Using hdb@2.29.4 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:15.975369] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:15.975598] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:15.975723] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:15.975776] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:15.975974] Deployment ended at 2026-06-24 09:23:15 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:15.976194] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:15.976344] (4s 462ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:16.018463] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:16.018488] npm notice New minor version of npm available! 11.12.1 -> 11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:16.018491] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:16.018499] npm notice To update run: npm install -g npm@11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:16.018502] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:16.122863] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:17.045302] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 stopping instance 6755375e-2fd3-4f4a-a71e-1098e502189a (STDOUT, CELL)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:17.045335] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 destroying container for instance 6755375e-2fd3-4f4a-a71e-1098e502189a (STDOUT, CELL)#
+#2026 06 24 09:23:21.510#Z#DEBUG#fef9b9a0-6fad-11f1-a6d1-eeee0a982112.projecttrackingsystem-db-deployer#flowable-async-job-executor-thread-16183#
+[PollExecuteTaskStatusExecution] 5c727d0a-7144-4211-9fde-81989a0365b9 [2026-06-24T09:23:19.773455] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully destroyed container for instance 6755375e-2fd3-4f4a-a71e-1098e502189a (STDOUT, CELL)#

@@ -1,0 +1,62 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <Dialog
+        id="aiDialog"
+        title="AI Insights"
+        contentWidth="700px"
+        contentHeight="500px"
+        draggable="true"
+        resizable="true">
+
+        <VBox class="sapUiMediumMargin">
+
+            <ObjectStatus
+                text="AI Recommendations"
+                state="Success"/>
+
+            <HBox
+                justifyContent="SpaceAround"
+                class="sapUiMediumMarginBottom">
+
+                <GenericTile header="Estimated Savings">
+    <TileContent>
+
+        <ObjectNumber
+            number="{dashboard>/aiInsights/estimatedSavings}"
+            unit="INR"/>
+
+    </TileContent>
+</GenericTile>
+
+                <GenericTile header="Insight Type">
+                    <TileContent>
+                        <ObjectNumber
+    number="{dashboard>/aiInsights/insightType}"/>
+                    </TileContent>
+                </GenericTile>
+
+            </HBox>
+
+            <Panel
+                headerText="AI Recommendation"
+                expandable="false">
+
+                <Text
+    text="{dashboard>/aiInsights/recommendation}"
+    wrapping="true"/>
+
+            </Panel>
+
+        </VBox>
+
+        <beginButton>
+            <Button
+                text="Close"
+                press=".onCloseAIDialog"/>
+        </beginButton>
+
+    </Dialog>
+
+</core:FragmentDefinition>

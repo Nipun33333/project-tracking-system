@@ -1,0 +1,60 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <Dialog
+        id="riskDialog"
+        title="Risk Alerts"
+        contentWidth="700px"
+        contentHeight="500px"
+        draggable="true"
+        resizable="true">
+
+        <VBox class="sapUiMediumMargin">
+
+            <ObjectStatus
+                text="Project Risk Analysis"
+                state="Error"/>
+
+            <HBox
+                justifyContent="SpaceAround"
+                class="sapUiMediumMarginBottom">
+
+                <GenericTile header="Alert Type">
+    <TileContent>
+        <Text text="{dashboard>/riskAlerts/alertType}"/>
+    </TileContent>
+</GenericTile>
+
+                <GenericTile header="Severity">
+    <TileContent>
+
+        <ObjectStatus
+            text="{dashboard>/riskAlerts/severity}"
+            state="Error"/>
+
+    </TileContent>
+</GenericTile>
+
+            </HBox>
+
+            <Panel
+    headerText="Risk Message">
+
+    <Text
+        text="{dashboard>/riskAlerts/message}"
+        wrapping="true"/>
+
+</Panel>
+
+        </VBox>
+
+        <beginButton>
+            <Button
+                text="Close"
+                press=".onCloseRiskDialog"/>
+        </beginButton>
+
+    </Dialog>
+
+</core:FragmentDefinition>

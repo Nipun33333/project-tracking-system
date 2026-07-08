@@ -1,0 +1,80 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <Dialog
+        id="resourcesDialog"
+        title="Top Costly Resources"
+        contentWidth="750px"
+        contentHeight="500px"
+        draggable="true"
+        resizable="true">
+
+        <VBox class="sapUiMediumMargin">
+
+            <ObjectStatus
+                text="Top Resource Analysis"
+                state="Information"/>
+
+            <Table
+                items="{dashboard>/resources}">
+
+                <columns>
+
+                    <Column>
+                        <Text text="Resource"/>
+                    </Column>
+
+                    <Column>
+                        <Text text="Role"/>
+                    </Column>
+
+                    <Column>
+                        <Text text="Daily Cost"/>
+                    </Column>
+
+                    <Column>
+                        <Text text="Recommendation"/>
+                    </Column>
+
+                </columns>
+
+                <items>
+
+                    <ColumnListItem>
+
+                        <cells>
+
+                            <Text text="{dashboard>resourceName}"/>
+
+                            <Text text="{dashboard>role}"/>
+
+                            <ObjectNumber
+                                number="{dashboard>dailyCost}"
+                                unit="₹"/>
+
+                            <Text
+                                text="{dashboard>recommendation}"
+                                wrapping="true"/>
+
+                        </cells>
+
+                    </ColumnListItem>
+
+                </items>
+
+            </Table>
+
+        </VBox>
+
+        <beginButton>
+
+            <Button
+                text="Close"
+                press=".onCloseResourcesDialog"/>
+
+        </beginButton>
+
+    </Dialog>
+
+</core:FragmentDefinition>
