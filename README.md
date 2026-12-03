@@ -21,7 +21,7 @@ npm ci
 npm start
 ```
 
-Open the CAP welcome page at http://localhost:4004 and follow the original SAPUI5 app link. For the ProjectOps cockpit, append `cockpit/index.html?mode=live` to the app directory URL (typically http://localhost:4004/projecttracking.projecttracking/cockpit/index.html?mode=live when served by the UI5 plugin). The new cockpit requests the existing same-origin `/odata/v4/project/` entities. It never substitutes demo data for failed live requests. The original Fiori application, OData service, CDS schema, SQLite seeds and SAP BTP/HANA configuration remain in the repository.
+Open the CAP welcome page at http://localhost:4004 and follow the original SAPUI5 app link and select **Open ProjectOps workspace** in the dashboard. Alternatively, append `cockpit/index.html?mode=live` to the app directory URL (typically http://localhost:4004/projecttracking.projecttracking/cockpit/index.html?mode=live when served by the UI5 plugin). The new cockpit requests the existing same-origin `/odata/v4/project/` entities. It never substitutes demo data for failed live requests. The original Fiori application, OData service, CDS schema, SQLite seeds and SAP BTP/HANA configuration remain in the repository.
 
 ## Features
 

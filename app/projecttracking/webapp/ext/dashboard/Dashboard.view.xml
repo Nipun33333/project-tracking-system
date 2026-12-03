@@ -24,7 +24,8 @@ xmlns:viz.feeds="sap.viz.ui5.controls.common.feeds">
     level="H1" />
 
 <Text
-    text="Executive AI-Powered Project Management Dashboard" />
+    text="Executive Project Management Dashboard" />
+<Link text="Open ProjectOps workspace" href="./cockpit/index.html?mode=live" target="_blank" class="sapUiTinyMarginTop" />
 
 
 </VBox>
